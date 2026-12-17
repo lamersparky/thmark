@@ -1,3 +1,6 @@
+<img width="256" height="256" alt="thmark cpp threescore" src="https://github.com/user-attachments/assets/d96be44b-a2c4-4891-a24f-b695be1c8cd0" />
+
+
 # THMARK 1.3.0: THREESCORE
 
 THMARK marks files and development-build artifacts with a deterministic, locally generated chip-style PNG. In 1.3.0, that PNG is also the complete verification record. The name **THREESCORE** refers to the self-contained seal.
